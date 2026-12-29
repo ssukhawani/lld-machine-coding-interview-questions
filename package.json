@@ -1,0 +1,25 @@
+{
+  "name": "lld-machine-coding-interview-questions",
+  "version": "1.0.0",
+  "description": "Low-level design (LLD) and machine coding interview questions with runnable TypeScript code: OOP, SOLID, design patterns, LRU cache, elevator, parking lot, BookMyShow, Splitwise and more",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "supertest": "^7.0.0",
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/supertest": "^6.0.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": ["low level design interview questions","lld interview questions","machine coding round","design patterns in typescript","design patterns in javascript","solid principles interview questions","lld in javascript","node js machine coding round"],
+  "license": "MIT"
+}
